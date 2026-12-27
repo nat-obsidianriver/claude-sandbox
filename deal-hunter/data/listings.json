@@ -1967,10 +1967,10 @@
    "id": "1051213771391165",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:54+00:00",
+   "last_seen": "2026-12-27T11:53:01+00:00",
    "location": "Northport, Alabama",
    "mileage": 195000,
-   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/980482723_1767278944730028_8140340008508361290_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=ECwB5GpwHRUQ7kNvwFnXLLw&_nc_oc=Adph3Qc3JUVom2u66yR27nVbEtqgpgIrw3_2gs8Xpsp5CHwuswRmU2-6M_c09x-Dvt4&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=i7dJVEenNnDiq_Sjo58NuA&_nc_ss=7f3a8&oh=00_AQXk3sXFT1a9Vu9uteuZYXeOITVaTpwkzD_yn_rt5f2fwQ&oe=6B3565BE",
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/980482723_1767278944730028_8140340008508361290_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=ECwB5GpwHRUQ7kNvwFnXLLw&_nc_oc=Adph3Qc3JUVom2u66yR27nVbEtqgpgIrw3_2gs8Xpsp5CHwuswRmU2-6M_c09x-Dvt4&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=ePmqI7kZ-m2tYLM4tfHrdw&_nc_ss=7f3a8&oh=00_AQbF5kU0jyHr8YcPIV-ieTrtTG8-MtzyuRij6tfzp1nT8w&oe=6B36B73E",
    "price": 15977,
    "price_history": [
     [
@@ -12796,10 +12796,10 @@
    "id": "1148048741354099",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:54+00:00",
+   "last_seen": "2026-12-27T11:53:01+00:00",
    "location": "Northport, Alabama",
    "mileage": 158000,
-   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/933983688_2611223602716440_3248042393932636362_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=M51zfHP_SY0Q7kNvwGRp2f1&_nc_oc=AdoatfdIr4fevAeDe3DW4mAFUmzQxcLXbr0yoDf-_Hmznsc-l3NQJ9FQ7S_kks1P9XA&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=i7dJVEenNnDiq_Sjo58NuA&_nc_ss=7f3a8&oh=00_AQWab5Sl97rBLTJx1yWA4k5cQ-vclOADKj30g1lke3qKsg&oe=6B357E1B",
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/933983688_2611223602716440_3248042393932636362_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=M51zfHP_SY0Q7kNvwGRp2f1&_nc_oc=AdoatfdIr4fevAeDe3DW4mAFUmzQxcLXbr0yoDf-_Hmznsc-l3NQJ9FQ7S_kks1P9XA&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=ePmqI7kZ-m2tYLM4tfHrdw&_nc_ss=7f3a8&oh=00_AQZgNyY1sxpptvrxkOKRkukQ9AswX8PHc0tabK8tVBAhHg&oe=6B36CF9B",
    "price": 17495,
    "price_history": [
     [
@@ -14863,6 +14863,29 @@
    "status": "filtered",
    "title": "2026 Kawasaki Z125 Pro",
    "url": "https://www.facebook.com/marketplace/item/1161159310159848/",
+   "year": 2026
+  },
+  "1161172379853057": {
+   "filter_reason": "title doesn't mention Civic",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1161172379853057",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:13+00:00",
+   "location": "Cottondale, Alabama",
+   "mileage": 300,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/981468071_2243497619930376_9220845235908595551_n.jpg?stp=c64.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=2AeU7XkN1eEQ7kNvwFYmdAg&_nc_oc=AdrdBhIAeOzlxeI-72t1_NhOOZO83wjGsf7cTJQxwVwU4RCf8vdPXv8ZGVafX4SePY8&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQax4sDDOiZ4RmfVvw6u2GsuWlk6SRACl_bnIictFcYPXA&oe=6B36CABE",
+   "price": 23142,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     23142
+    ]
+   ],
+   "search": "Civic Si",
+   "status": "filtered",
+   "title": "2026 Chevrolet Trax LS",
+   "url": "https://www.facebook.com/marketplace/item/1161172379853057/",
    "year": 2026
   },
   "1161316193080586": {
@@ -18097,6 +18120,29 @@
    "url": "https://www.facebook.com/marketplace/item/1185489710705082/",
    "year": 2025
   },
+  "1185525800693378": {
+   "filter_reason": "title doesn't mention Tacoma",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1185525800693378",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:52:48+00:00",
+   "location": "Cottondale, Alabama",
+   "mileage": 300,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/981973212_1182179734706664_428053140479695386_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=weRWGHLPLCgQ7kNvwEoauAH&_nc_oc=AdqHHwd0H_pkHE8AIc7eYz9OvykaryE8bVVbgUQEhjn6gFsryRn1zcdKP8NLaFRYIsM&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=wh4P1Fo8YebLUFNxtD0DQw&_nc_ss=7d3a8&oh=00_AQZqBWNXoC74CfwLymYvbDDE8h8XOurNoPfr1qqWK7JgTQ&oe=6B36D609",
+   "price": 35145,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     35145
+    ]
+   ],
+   "search": "Tacoma TRD",
+   "status": "filtered",
+   "title": "2027 Chevrolet Equinox RS",
+   "url": "https://www.facebook.com/marketplace/item/1185525800693378/",
+   "year": 2027
+  },
   "1185752600616731": {
    "filter_reason": "title doesn't mention Tacoma",
    "first_seen": "2026-11-15T11:52:41+00:00",
@@ -20202,6 +20248,29 @@
    "title": "2020 Chevrolet Silverado 1500 WT",
    "url": "https://www.facebook.com/marketplace/item/1224848560183730/",
    "year": 2020
+  },
+  "1225172636842905": {
+   "filter_reason": "title doesn't mention Civic",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1225172636842905",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:13+00:00",
+   "location": "Gordo, Alabama",
+   "mileage": null,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/977404662_1470281498508607_6050087562735070639_n.jpg?stp=c0.12.261.261a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=guel-zYg2ekQ7kNvwEfUxha&_nc_oc=Adp7l5gE_18XOkzUhD-xNxXtAgw_a1eqqBOtMkwgo0epz2-Dua1Mcv61uCHyvGjQcMk&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQbh7u-erxmQuoQXgy43XIZdu4iPVuTjBqIr4yK4sLdkMA&oe=6B36BAB1",
+   "price": 21000,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     21000
+    ]
+   ],
+   "search": "Civic Si",
+   "status": "filtered",
+   "title": "2024 Hyundai Kona",
+   "url": "https://www.facebook.com/marketplace/item/1225172636842905/",
+   "year": 2024
   },
   "1225361970147184": {
    "filter_reason": "title doesn't mention Civic",
@@ -32287,10 +32356,10 @@
    "id": "1523257476039424",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:54+00:00",
+   "last_seen": "2026-12-27T11:53:01+00:00",
    "location": "Northport, Alabama",
    "mileage": 238000,
-   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/932493959_2278537912702131_6960102232290897636_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1mX1RTH8DtkQ7kNvwHyA1SQ&_nc_oc=Ado2M0T7p_VqNXg5VdrDN61CLgx61OGs8txcg0inX6ByfCYX2F_RnMuAuuho3jpvBFg&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=i7dJVEenNnDiq_Sjo58NuA&_nc_ss=7f3a8&oh=00_AQXQYKhRZQBxsweHjsnhtxGWAZ5UvjojN-MdR-Gx8tt0LA&oe=6B3581B6",
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/932493959_2278537912702131_6960102232290897636_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1mX1RTH8DtkQ7kNvwHyA1SQ&_nc_oc=Ado2M0T7p_VqNXg5VdrDN61CLgx61OGs8txcg0inX6ByfCYX2F_RnMuAuuho3jpvBFg&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=ePmqI7kZ-m2tYLM4tfHrdw&_nc_ss=7f3a8&oh=00_AQY_raPenRXIJOjJYWoreXpjiXOVuhiczb9Ed8RZzwoZGA&oe=6B36D336",
    "price": 11477,
    "price_history": [
     [
@@ -33201,6 +33270,29 @@
    "url": "https://www.facebook.com/marketplace/item/1543195584496947/",
    "year": 1979
   },
+  "1545120654171065": {
+   "filter_reason": "title doesn't mention 4Runner",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1545120654171065",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:01+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": 129000,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/930142447_2084217029548716_8395597516393491249_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=7sg2HAbfPYEQ7kNvwG7b-IL&_nc_oc=AdrQ3RPaddo68GsuaIe_qqANiagSeQwUsgxg9BvlNvfmD-xgp4k9gJ0ivZgKFdVQ7PQ&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=aY9SpFZ2fFB_a_foA1MLJQ&_nc_ss=7d3a8&oh=00_AQZXGVMkUcLWO44uZx_IRoFnkO5XbYqXpgvNdyyDaJ5cKA&oe=6B36D57B",
+   "price": 29990,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     29990
+    ]
+   ],
+   "search": "4Runner",
+   "status": "filtered",
+   "title": "2022 Ford F-150 XLT SuperCrew 5.5-ft. Bed 4WD",
+   "url": "https://www.facebook.com/marketplace/item/1545120654171065/",
+   "year": 2022
+  },
   "1545287347407856": {
    "filter_reason": "title doesn't mention Civic",
    "first_seen": "2026-11-12T11:52:35+00:00",
@@ -33672,10 +33764,10 @@
    "id": "1566635885278163",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:53:04+00:00",
+   "last_seen": "2026-12-27T11:53:13+00:00",
    "location": "Cottondale, Alabama",
    "mileage": 300,
-   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/980759187_2300456574198613_327947511888045638_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=4u5_tGwpprcQ7kNvwHTVjlm&_nc_oc=Adq5Y9oohvky-1HnzHQPfqwiXnOG25qKsRVHAJXV4AFccARtxuSEA9BcbYzFH8cSx44&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=2WKyb17ammZpNUs6oTQGEA&_nc_ss=7d3a8&oh=00_AQV2wpd2-hvUjqZ2C3EPj45ncVOlqQ9Sl6x6i0EM1Jtwbg&oe=6B356623",
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/980759187_2300456574198613_327947511888045638_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=XXmVNRbhxYQQ7kNvwHdlKp0&_nc_oc=AdoNWqacxNjZLMkOOzt8DD1ZMIwVfbZxQ5w6zWolD4gqMKfsjroxeRVEDecMMW-ijAM&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQbpJuErJ-AzDDTmi7o7q_eqseL2RI30ISSey4SKRZo-Nw&oe=6B36B7A3",
    "price": 26617,
    "price_history": [
     [
@@ -38773,6 +38865,29 @@
    "url": "https://www.facebook.com/marketplace/item/1647023927070007/",
    "year": 2026
   },
+  "1647084790796277": {
+   "filter_reason": "title doesn't mention 4Runner",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1647084790796277",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:01+00:00",
+   "location": "Cottondale, Alabama",
+   "mileage": 300,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/989496641_1519783966947035_8260627517292711247_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=MNzPjeIaEMoQ7kNvwHrWTIV&_nc_oc=AdrXV_0ReKWbT9FELXi1OFUES9XFFFSp7R6GDjD0GyjuSxiUz1m0V7isZmqGjpCMEdA&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=aY9SpFZ2fFB_a_foA1MLJQ&_nc_ss=7d3a8&oh=00_AQbCkLHFVkTpHvmIDeC2oVzbF1n0-2iV0gpEcOfQHrxQow&oe=6B36DA01",
+   "price": 27166,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     27166
+    ]
+   ],
+   "search": "4Runner",
+   "status": "filtered",
+   "title": "2026 Chevrolet Trax 2RS",
+   "url": "https://www.facebook.com/marketplace/item/1647084790796277/",
+   "year": 2026
+  },
   "1647153370141090": {
    "filter_reason": "title doesn't mention 4Runner",
    "first_seen": "2026-10-20T11:52:40+00:00",
@@ -38818,6 +38933,29 @@
    "title": "2022 GMC Sierra 1500 Pro",
    "url": "https://www.facebook.com/marketplace/item/1647283120471450/",
    "year": 2022
+  },
+  "1647646776667837": {
+   "filter_reason": "title doesn't mention Miata",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1647646776667837",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:28+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": null,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/981178666_2099033810779751_8544803876691347888_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=5mbxU_gHbB8Q7kNvwHnxtZJ&_nc_oc=AdqPAY4aLSc2OAQq9zMPWjpjoWw2O9aHfWF4nR-c0c0ucHqSMz81HhvQLwCijeFrXtY&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=euhx7yIT2AwdAVtsYYKuyA&_nc_ss=7d3a8&oh=00_AQZyjwiZ8woJvkreghJ7a369y1kjyafYhM0gZguZ2DG1ug&oe=6B36CC03",
+   "price": 7500,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     7500
+    ]
+   ],
+   "search": "Miata NB",
+   "status": "filtered",
+   "title": "Cedar Creek camper",
+   "url": "https://www.facebook.com/marketplace/item/1647646776667837/",
+   "year": null
   },
   "1647964036988293": {
    "filter_reason": "title doesn't mention Miata",
@@ -39446,10 +39584,10 @@
    "id": "1654253285983625",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:43+00:00",
+   "last_seen": "2026-12-27T11:52:48+00:00",
    "location": "Tuscaloosa, Alabama",
    "mileage": 130000,
-   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/974326131_1594812109331622_6496983817796263746_n.jpg?stp=c0.0.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=wR1Kg-9lxHkQ7kNvwHE1CKy&_nc_oc=Adp9v2bOwAubJHmws_mcXBJNiQdtrbAwFBBtyDWy8dznHclxAyAcRJCJ_7PKYjocidQ&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=xFflS481N1zYq2Gi-hIQig&_nc_ss=7f3a8&oh=00_AQUHQ3CKilER8LS5JTOQWW-nyrBzEQ9HEgf-kT8E082SDQ&oe=6B3563A5",
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/974326131_1594812109331622_6496983817796263746_n.jpg?stp=c0.0.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=wR1Kg-9lxHkQ7kNvwHE1CKy&_nc_oc=Adp9v2bOwAubJHmws_mcXBJNiQdtrbAwFBBtyDWy8dznHclxAyAcRJCJ_7PKYjocidQ&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=THsjphLptcaxhfk1QHfBow&_nc_ss=7f3a8&oh=00_AQZVjS9a-KiMjjOkI1c9x9AviCv1XEoa5mVPdjMFuAfeaQ&oe=6B36B525",
    "price": 24990,
    "price_history": [
     [
@@ -42543,10 +42681,10 @@
    "id": "1682024976734167",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:43+00:00",
+   "last_seen": "2026-12-27T11:52:48+00:00",
    "location": "Cottondale, Alabama",
    "mileage": 300,
-   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/980796272_1829227161714172_294341711059732440_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=M-Iwq0FEs2QQ7kNvwH3R1tN&_nc_oc=AdoaWJAU6GmQhkCHWCa077JLP_J_Bvs_pzXF-8ar5Xvq2on89eE-q2cynO2R4iUVUos&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=9LcjAc-QYnHQKxxrOX0_DA&_nc_ss=7d3a8&oh=00_AQWZjvOmBtxkg3vs_Grwla8fuyhs8Pytwld5A1Xs9jhGUw&oe=6B35941F",
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/980796272_1829227161714172_294341711059732440_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=M-Iwq0FEs2QQ7kNvwH3R1tN&_nc_oc=AdoaWJAU6GmQhkCHWCa077JLP_J_Bvs_pzXF-8ar5Xvq2on89eE-q2cynO2R4iUVUos&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=wh4P1Fo8YebLUFNxtD0DQw&_nc_ss=7d3a8&oh=00_AQYiqpPHQ3ZqCIg8DT_PsDNf_G8JS7x5U4Zd718-91zvuw&oe=6B36E59F",
    "price": 33135,
    "price_history": [
     [
@@ -44007,6 +44145,29 @@
    "url": "https://www.facebook.com/marketplace/item/1694336576043067/",
    "year": null
   },
+  "1695304962377249": {
+   "filter_reason": "title doesn't mention Miata",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1695304962377249",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:28+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": 119000,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/982478275_1144955031877844_4391837021912345922_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=ZavmH9TgnAUQ7kNvwEQnK0a&_nc_oc=AdrLEcccAjA8tascQ68HCL5qlaiTIRmcFOydwsEG3OA4iKb-KcBBQjePZfzw6gD6_Mc&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=euhx7yIT2AwdAVtsYYKuyA&_nc_ss=7d3a8&oh=00_AQY6zsvAjl2jHde58t_pJtZL28F7RtzEQ8G3DhyJdGc7bQ&oe=6B36D2C1",
+   "price": 11990,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     11990
+    ]
+   ],
+   "search": "Miata NB",
+   "status": "filtered",
+   "title": "2020 Nissan NV200 S",
+   "url": "https://www.facebook.com/marketplace/item/1695304962377249/",
+   "year": 2020
+  },
   "1695376362004520": {
    "filter_reason": "title doesn't mention Civic",
    "first_seen": "2026-10-15T11:52:44+00:00",
@@ -44358,15 +44519,15 @@
    "year": 2027
   },
   "1699581554975723": {
-   "filter_reason": "title doesn't mention Civic",
+   "filter_reason": "title doesn't mention 4Runner",
    "first_seen": "2026-12-22T11:52:30+00:00",
    "id": "1699581554975723",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-23T11:53:08+00:00",
+   "last_seen": "2026-12-27T11:53:01+00:00",
    "location": "Tuscaloosa, Alabama",
    "mileage": null,
-   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/934223767_1459948612850976_2825984582250990949_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=tL3qTKn1vXUQ7kNvwE6XDkq&_nc_oc=Adoz9QGoQgcwx6Hy1H_lxyn_r8yQhT3sTcF5mrkNP-kq129_c6L_q1B0Id88GKZKjGY&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=XE9u68xxulKlhMOSGXBYFg&_nc_ss=7f3a8&oh=00_AQVqITB8IJADi0_TgKXJk_j48FaNx11sEkNVqDzcnR-tsg&oe=6B317707",
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/934223767_1459948612850976_2825984582250990949_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=HiLb-uV3Xj8Q7kNvwF4Ada-&_nc_oc=AdoQC2s4FVmLx-EV69z-LX7IXv25JUWnP23JW6Px94Y9V6swe64CYxhRnK4AGi1NUqY&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=ePmqI7kZ-m2tYLM4tfHrdw&_nc_ss=7f3a8&oh=00_AQadsR5N_T9VMCez0Udm-hZulBCR0TE-J8Kw0Dd7m1ZkMQ&oe=6B36BD07",
    "price": 9000,
    "price_history": [
     [
@@ -44374,7 +44535,7 @@
      9000
     ]
    ],
-   "search": "Civic Si",
+   "search": "4Runner",
    "status": "filtered",
    "title": "2013 chevrolet silverado 4x4 extended cab",
    "url": "https://www.facebook.com/marketplace/item/1699581554975723/",
@@ -46340,6 +46501,29 @@
    "url": "https://www.facebook.com/marketplace/item/1722013229262762/",
    "year": 2024
   },
+  "1722312586233906": {
+   "filter_reason": "title doesn't mention Miata",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1722312586233906",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:28+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": 128000,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/941123707_1196106172921795_1150282167727561565_n.jpg?stp=c0.0.261.261a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1H0Goinue4AQ7kNvwEAqp5K&_nc_oc=Adpyimo_-6Avm3qpeFk9g63msNq-N5ZX1JA-IMgkqdeP95jhOJ5wnMwu9KoN_jUG0L0&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=euhx7yIT2AwdAVtsYYKuyA&_nc_ss=7d3a8&oh=00_AQYF-6w9a3Bes07U2OJu_Kyg-E9AqBfiqwj4qYscd-f36A&oe=6B36DEAB",
+   "price": 6244,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     6244
+    ]
+   ],
+   "search": "Miata NB",
+   "status": "filtered",
+   "title": "2009 Mazda MAZDA3 4dr Sdn Auto i Touring Value",
+   "url": "https://www.facebook.com/marketplace/item/1722312586233906/",
+   "year": 2009
+  },
   "1722381905534197": {
    "filter_reason": "title doesn't mention 4Runner",
    "first_seen": "2026-10-11T12:32:33+00:00",
@@ -46799,6 +46983,29 @@
    "title": "2003 Goldwing Trike",
    "url": "https://www.facebook.com/marketplace/item/1728860242137990/",
    "year": 2003
+  },
+  "1729373025644516": {
+   "filter_reason": "title doesn't mention Civic",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1729373025644516",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:13+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": 144000,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/981613815_1239706728533388_1282853788774024180_n.jpg?stp=c0.0.261.261a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=5DyueqYBm9sQ7kNvwGbjNZM&_nc_oc=Adr5KBisesu39T6-5fFHYABiw7SAe8v0mhJpNWW38joIgOB1LjYLQ4aq8xMEk6991dg&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQZ0KqIWWS4_TcOTf056GpcmAjLb3DjAblOjZCtlYaFOxQ&oe=6B36DBE9",
+   "price": 14990,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     14990
+    ]
+   ],
+   "search": "Civic Si",
+   "status": "filtered",
+   "title": "2019 Chevrolet Camaro 1LT Coupe",
+   "url": "https://www.facebook.com/marketplace/item/1729373025644516/",
+   "year": 2019
   },
   "1730813991718148": {
    "filter_reason": "title doesn't mention Miata",
@@ -48277,6 +48484,29 @@
    "title": "GPI",
    "url": "https://www.facebook.com/marketplace/item/1759356742276905/",
    "year": null
+  },
+  "1760189189148246": {
+   "filter_reason": "title doesn't mention Miata",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1760189189148246",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:28+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": null,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/927542650_1583677573592156_578922447447746838_n.jpg?stp=c0.152.261.261a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Qx0n9VxuA4AQ7kNvwEUZlZ9&_nc_oc=AdqUSx9G9Oi9pNzrF70gtb4BcFjZT9mVrIARGiMmohcjsvlXSR9G3bBtdEFCv_ZVqaQ&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=euhx7yIT2AwdAVtsYYKuyA&_nc_ss=7d3a8&oh=00_AQZqPE-B9oczrEwv5UyFWeHQgclQiLUlY0Y0HTZnhUFv-g&oe=6B36BBCF",
+   "price": 7500,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     7500
+    ]
+   ],
+   "search": "Miata NB",
+   "status": "filtered",
+   "title": "2027 Quality Cargo tandem axle Trailer",
+   "url": "https://www.facebook.com/marketplace/item/1760189189148246/",
+   "year": 2027
   },
   "1761808954926992": {
    "filter_reason": "title doesn't mention Civic",
@@ -50507,6 +50737,29 @@
    "url": "https://www.facebook.com/marketplace/item/1795003091741300/",
    "year": 2022
   },
+  "1795049198251441": {
+   "filter_reason": "title doesn't mention Civic",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1795049198251441",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:13+00:00",
+   "location": "Cottondale, Alabama",
+   "mileage": 51000,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/936782068_30544243218501410_4559949643579040813_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=CFpSI3MLstcQ7kNvwFT3LcH&_nc_oc=AdokXE0MT3gWYnKnivRAMplJKYvC9ANz1sYqJlO3Rk-vWhriVTlZBbYzcjMw_AoL-Q4&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQb1lqRXWOoh_xfxEvnLpsIAuOkKqf_BLvxQ8F554sPumg&oe=6B36D410",
+   "price": 18773,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     18773
+    ]
+   ],
+   "search": "Civic Si",
+   "status": "filtered",
+   "title": "2023 Chevrolet TrailBlazer LT",
+   "url": "https://www.facebook.com/marketplace/item/1795049198251441/",
+   "year": 2023
+  },
   "1795234752217373": {
    "filter_reason": "title doesn't mention Miata",
    "first_seen": "2026-12-02T11:52:39+00:00",
@@ -51898,10 +52151,10 @@
    "id": "1811789593263088",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:54+00:00",
+   "last_seen": "2026-12-27T11:53:01+00:00",
    "location": "Cottondale, Alabama",
    "mileage": 300,
-   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/925396414_1697396761790306_1316643227720335817_n.jpg?stp=c64.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=681KYn7r-xsQ7kNvwEP1JVl&_nc_oc=AdrpmxdiaMLkIlFHw1uChM87uXnrfqbIYk1OvMpdvtxDphDGIADU9hEJV7oQcuTJpF4&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=CfhPwBbIg6e421zuxLQrRQ&_nc_ss=7d3a8&oh=00_AQX7zCsiUu7i5-dNtm-FX2-dwnWM4BmOcigrpmTOihfLUg&oe=6B357392",
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/925396414_1697396761790306_1316643227720335817_n.jpg?stp=c64.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=681KYn7r-xsQ7kNvwEP1JVl&_nc_oc=AdrpmxdiaMLkIlFHw1uChM87uXnrfqbIYk1OvMpdvtxDphDGIADU9hEJV7oQcuTJpF4&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=aY9SpFZ2fFB_a_foA1MLJQ&_nc_ss=7d3a8&oh=00_AQYFwS5xbQK9fPtCE2gSCh3Mb1aFfuQzeVcPr0u72KqPpA&oe=6B36C512",
    "price": 29149,
    "price_history": [
     [
@@ -53139,6 +53392,29 @@
    "url": "https://www.facebook.com/marketplace/item/1826165468729787/",
    "year": 2009
   },
+  "1826339791954106": {
+   "filter_reason": "title doesn't mention Civic",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "1826339791954106",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:13+00:00",
+   "location": "Northport, Alabama",
+   "mileage": null,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/975463888_1756515576069859_4190658286808550331_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=EeIs9MVleqAQ7kNvwHCRzZ2&_nc_oc=AdoP-_ukXK0bCxxe500Xk9Jr9XUlph4F9GcsWSKzWhDwjkNKiIdLjG_acDU9YcXL4Vc&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQbGH_gmFBSvX-w__RyfXPB1bBWTW6GoVxfLZmWrePeVcg&oe=6B36B4DA",
+   "price": 25000,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     25000
+    ]
+   ],
+   "search": "Civic Si",
+   "status": "filtered",
+   "title": "2015 HINO 268",
+   "url": "https://www.facebook.com/marketplace/item/1826339791954106/",
+   "year": 2015
+  },
   "1827071098479141": {
    "filter_reason": "title doesn't mention 4Runner",
    "first_seen": "2026-10-11T12:32:42+00:00",
@@ -53513,10 +53789,10 @@
    "id": "1831256604756403",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:54+00:00",
+   "last_seen": "2026-12-27T11:53:01+00:00",
    "location": "Brookwood, Alabama",
    "mileage": null,
-   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/977330413_1053896093639132_5780116578768106599_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=IvLO5h8TLoEQ7kNvwGAChbD&_nc_oc=Adr3nUme-844vWAVT1zdlUjK22kf5mlWbao2GCSsKIV_Nj3ed85LIt3FhJ4PCDZlKNw&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=i7dJVEenNnDiq_Sjo58NuA&_nc_ss=7f3a8&oh=00_AQUAzrMv6X4lheiYZTYDshkuMs9zKoYG6nJOTWCLGCSEhw&oe=6B356557",
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/977330413_1053896093639132_5780116578768106599_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=IvLO5h8TLoEQ7kNvwGAChbD&_nc_oc=Adr3nUme-844vWAVT1zdlUjK22kf5mlWbao2GCSsKIV_Nj3ed85LIt3FhJ4PCDZlKNw&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=ePmqI7kZ-m2tYLM4tfHrdw&_nc_ss=7f3a8&oh=00_AQbaX8eGaKtNRjGeYdqGGEAsAKL418E6xxiGxWaujy7pVQ&oe=6B36B6D7",
    "price": 5500,
    "price_history": [
     [
@@ -55526,10 +55802,10 @@
    "id": "1852500592748309",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:54+00:00",
+   "last_seen": "2026-12-27T11:53:01+00:00",
    "location": "Northport, Alabama",
    "mileage": 164000,
-   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/938010998_2678204389305999_6363175975181193986_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=-iyq9PGXv8UQ7kNvwECSiXB&_nc_oc=AdpNhdGFNNliAbhiCn3QSITQ9lTgP012EHe0BIYiw0Hy_gQOknLAtZeOeR8uWYS1GSU&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=i7dJVEenNnDiq_Sjo58NuA&_nc_ss=7f3a8&oh=00_AQVLqD1RMRzAF33gkzUuyenLb8fjR9pbBljl0q6INfU0-A&oe=6B3583B8",
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/938010998_2678204389305999_6363175975181193986_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=-iyq9PGXv8UQ7kNvwECSiXB&_nc_oc=AdpNhdGFNNliAbhiCn3QSITQ9lTgP012EHe0BIYiw0Hy_gQOknLAtZeOeR8uWYS1GSU&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=ePmqI7kZ-m2tYLM4tfHrdw&_nc_ss=7f3a8&oh=00_AQbZIgnbfPxjE80NvsRCzeWi51oZsH0T_e1ngFmV6bTO8g&oe=6B36D538",
    "price": 11977,
    "price_history": [
     [
@@ -67141,6 +67417,29 @@
    "url": "https://www.facebook.com/marketplace/item/2215220725697221/",
    "year": null
   },
+  "2215367882390104": {
+   "filter_reason": "title doesn't mention Civic",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "2215367882390104",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:13+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": 109000,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/981466385_2029469898011987_6407412448408538390_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=xXVEoFnGyL4Q7kNvwEZUgmm&_nc_oc=AdpN8KlxRwOv1W54-8R-UA5wIWOy9Kh4mI7MUR_Ex_BKE-TA32LW1Oh3ayEDe18J8CA&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQbQaIyonDdKsmxsyffsXjJQUMxIGkgo2tSxZQwkAuV7Dg&oe=6B36E25D",
+   "price": 14990,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     14990
+    ]
+   ],
+   "search": "Civic Si",
+   "status": "filtered",
+   "title": "2016 Ford Transit Connect Cargo Van XL LWB w/Rear Liftgate",
+   "url": "https://www.facebook.com/marketplace/item/2215367882390104/",
+   "year": 2016
+  },
   "2215536799371337": {
    "filter_reason": "title doesn't mention 4Runner",
    "first_seen": "2026-11-06T11:52:43+00:00",
@@ -68119,6 +68418,29 @@
    "url": "https://www.facebook.com/marketplace/item/2240653896848577/",
    "year": 2017
   },
+  "2240830210146254": {
+   "filter_reason": "title doesn't mention Miata",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "2240830210146254",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:28+00:00",
+   "location": "Abernant, Alabama",
+   "mileage": null,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/984566841_1167614736120020_5567799085464246566_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=por-QO8T9OsQ7kNvwHA5m1O&_nc_oc=AdrkQpsRR9FUeF21pnOQFlfK6eHkqvgReU0WEp8UKDqZ0AY0znLb-Fa_230YBx_4FtU&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=euhx7yIT2AwdAVtsYYKuyA&_nc_ss=7d3a8&oh=00_AQbTgbf06uhZIHa4A6NTMhLsEKxj6pnpDVyh3JoYTbyW4g&oe=6B36DF8E",
+   "price": 12000,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     12000
+    ]
+   ],
+   "search": "Miata NB",
+   "status": "filtered",
+   "title": "06 toyota tacoma",
+   "url": "https://www.facebook.com/marketplace/item/2240830210146254/",
+   "year": null
+  },
   "2240865093481876": {
    "filter_reason": "title doesn't mention Civic",
    "first_seen": "2026-12-21T11:52:50+00:00",
@@ -68486,6 +68808,29 @@
    "title": "Big Red",
    "url": "https://www.facebook.com/marketplace/item/2252057952377359/",
    "year": null
+  },
+  "2254355202152641": {
+   "filter_reason": "title doesn't mention 4Runner",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "2254355202152641",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:01+00:00",
+   "location": "Cottondale, Alabama",
+   "mileage": 6900,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/925589388_1563368295851915_3603904398512429645_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Inl6KJmKBtMQ7kNvwHYTHPF&_nc_oc=AdrXd1DErKMHSJr7SPgFYOr1qe_1cn3vtVYd9cXN6utsTIE9-iJ_HjjI89FIKr8MEQ0&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=aY9SpFZ2fFB_a_foA1MLJQ&_nc_ss=7d3a8&oh=00_AQYYok0ttpsvsczJ8MQAH1XCVvxbca1HxydrGipjipHJqQ&oe=6B36BB95",
+   "price": 31141,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     31141
+    ]
+   ],
+   "search": "4Runner",
+   "status": "filtered",
+   "title": "2026 Chevrolet Colorado Work Truck",
+   "url": "https://www.facebook.com/marketplace/item/2254355202152641/",
+   "year": 2026
   },
   "2255236992054226": {
    "filter_reason": "title doesn't mention Miata",
@@ -69660,6 +70005,29 @@
    "url": "https://www.facebook.com/marketplace/item/2291279048273601/",
    "year": 2024
   },
+  "2291971491392448": {
+   "filter_reason": "title doesn't mention Miata",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "2291971491392448",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:28+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": 350000,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/935120097_30245890118351866_5565043692800831789_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=TRHfNXLhEPwQ7kNvwEXJ5iR&_nc_oc=Ado9MO3kYFndeYg1ye4-tOjTXnGwXTvrVxhMfGQ8c0waaHduMBr57gTG63ISDYWQXoA&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=euhx7yIT2AwdAVtsYYKuyA&_nc_ss=7d3a8&oh=00_AQbdz_CacY0TdduhB3tMbQps9xSSOrsNiAOEn4j-88H-lA&oe=6B36B5A9",
+   "price": 2500,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     2500
+    ]
+   ],
+   "search": "Miata NB",
+   "status": "filtered",
+   "title": "2005 Scion xA \u00b7 Release Series 1.0 Limited Ed",
+   "url": "https://www.facebook.com/marketplace/item/2291971491392448/",
+   "year": 2005
+  },
   "2292025018256847": {
    "filter_reason": "title doesn't mention Tacoma",
    "first_seen": "2026-10-19T11:52:38+00:00",
@@ -69704,6 +70072,29 @@
    "status": "filtered",
    "title": "2021 Chevrolet Tahoe LT",
    "url": "https://www.facebook.com/marketplace/item/2292421025023076/",
+   "year": 2021
+  },
+  "2293678881199425": {
+   "filter_reason": "title doesn't mention Tacoma",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "2293678881199425",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:52:48+00:00",
+   "location": "Cottondale, Alabama",
+   "mileage": 50000,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/981130087_1485259430445406_7640842903713006181_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=P9JLiGS-IO8Q7kNvwEdWK5q&_nc_oc=Ado4rhIx9pUXJyLm5Z1JIpuG-XJJW522ZwiDGsrWsWPhdT7L8IZxLsL5FQF4-3DjJG8&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=wh4P1Fo8YebLUFNxtD0DQw&_nc_ss=7d3a8&oh=00_AQaWxJWJvuw5Z1yvkojP_YSv1F6-qcVzSu0OvGgAHAwslg&oe=6B36C53F",
+   "price": 37120,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     37120
+    ]
+   ],
+   "search": "Tacoma TRD",
+   "status": "filtered",
+   "title": "2021 Chevrolet Silverado 1500 RST",
+   "url": "https://www.facebook.com/marketplace/item/2293678881199425/",
    "year": 2021
   },
   "2295196248097320": {
@@ -73061,15 +73452,15 @@
    "year": 2015
   },
   "2406639990138791": {
-   "filter_reason": "title doesn't mention Civic",
+   "filter_reason": "title doesn't mention Miata",
    "first_seen": "2026-12-26T11:52:43+00:00",
    "id": "2406639990138791",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:53:04+00:00",
+   "last_seen": "2026-12-27T11:53:28+00:00",
    "location": "Northport, Alabama",
    "mileage": 147000,
-   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/983211433_965555439857303_2024292531616356638_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=jhO0yx-t5sYQ7kNvwGJTyO2&_nc_oc=AdoURwEd7jzX5qmiWQIEgxr77vVXk_LTJKBByFOk_QK3Kv1bSLPCDjNoejbgz7q-xA4&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=2WKyb17ammZpNUs6oTQGEA&_nc_ss=7d3a8&oh=00_AQV5NE5FihvMfhnLZLEOJ7tYHhC5_dmd8c_lAgBfaS3b9A&oe=6B356ED0",
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/983211433_965555439857303_2024292531616356638_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=hQDJXpjdNlIQ7kNvwGi80UL&_nc_oc=Adr-AqqDZPdFexcV4ETplQZj9vJ8wIyFYZxLU8jvOjlqF3zt6VRo2bGoOXsqvfXsRSU&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=euhx7yIT2AwdAVtsYYKuyA&_nc_ss=7d3a8&oh=00_AQZfUmR51U1GLbF9LW3ZBj9xR_qZlvJ97JagZUYlCZySeg&oe=6B36C050",
    "price": 11977,
    "price_history": [
     [
@@ -73077,7 +73468,7 @@
      11977
     ]
    ],
-   "search": "Civic Si",
+   "search": "Miata NB",
    "status": "filtered",
    "title": "2005 Toyota Tacoma Access Cab",
    "url": "https://www.facebook.com/marketplace/item/2406639990138791/",
@@ -74095,6 +74486,29 @@
    "url": "https://www.facebook.com/marketplace/item/2488127601592889/",
    "year": null
   },
+  "2488512588630169": {
+   "filter_reason": "title doesn't mention Civic",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "2488512588630169",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:13+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": 126000,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/984438325_1215229984277406_1624892383192167504_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=vAJyfaao4yEQ7kNvwE89MhE&_nc_oc=AdoQnsl2p-fZZDqpuglwojKo0BGqpb-ehrUd1KhUY0tUVQ1AKTwU9bkeitzbIjesZNE&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQa8Kf_mhwIWqKx7UrSqO9Zb_UvbB-hNjF_W1KnYUzjp4g&oe=6B36DBEB",
+   "price": 19990,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     19990
+    ]
+   ],
+   "search": "Civic Si",
+   "status": "filtered",
+   "title": "2021 Dodge Charger R/T",
+   "url": "https://www.facebook.com/marketplace/item/2488512588630169/",
+   "year": 2021
+  },
   "2490192775107443": {
    "filter_reason": "title doesn't mention Civic",
    "first_seen": "2026-12-02T11:52:39+00:00",
@@ -75067,10 +75481,10 @@
    "id": "2576020636260954",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:54+00:00",
+   "last_seen": "2026-12-27T11:53:01+00:00",
    "location": "Northport, Alabama",
    "mileage": 205000,
-   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/964149910_1567008811922480_278228297194484131_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=t3Eo9EPdZcIQ7kNvwEkPFJx&_nc_oc=AdqMolfZqnVTU3rkW2gchenTcHx2XaaduFEg8iNS5mI0U85DetzUcNQPIW7uu6aGm-U&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=i7dJVEenNnDiq_Sjo58NuA&_nc_ss=7f3a8&oh=00_AQU8SSi05cKN-gU1LwZt7AM0DHQzbYo02Eyc23H6ibwwjw&oe=6B358736",
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/964149910_1567008811922480_278228297194484131_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=t3Eo9EPdZcIQ7kNvwEkPFJx&_nc_oc=AdqMolfZqnVTU3rkW2gchenTcHx2XaaduFEg8iNS5mI0U85DetzUcNQPIW7uu6aGm-U&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=ePmqI7kZ-m2tYLM4tfHrdw&_nc_ss=7f3a8&oh=00_AQalqDd-fs-2fOvfRJbfbHJigaO_PsY6fr9goY733WYAWQ&oe=6B36D8B6",
    "price": 16977,
    "price_history": [
     [
@@ -75458,10 +75872,10 @@
    "id": "2605522736525741",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:52:54+00:00",
+   "last_seen": "2026-12-27T11:53:01+00:00",
    "location": "Northport, Alabama",
    "mileage": 166000,
-   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/925946960_2257430891874741_3838201511488781608_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=yaJR0gghGRMQ7kNvwGq-HDv&_nc_oc=Adq14JHMlUi6KhGAzrQ5ba4Km_i77XU5S2-cIUZ-9AN1V9hxq7niOqhn4KDTFdBBmyw&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=i7dJVEenNnDiq_Sjo58NuA&_nc_ss=7f3a8&oh=00_AQVozdaEfmpwkRpbhazwW2oghF8u6cxChWWRrTO9vRu2Hw&oe=6B358575",
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/925946960_2257430891874741_3838201511488781608_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=yaJR0gghGRMQ7kNvwGq-HDv&_nc_oc=Adq14JHMlUi6KhGAzrQ5ba4Km_i77XU5S2-cIUZ-9AN1V9hxq7niOqhn4KDTFdBBmyw&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=ePmqI7kZ-m2tYLM4tfHrdw&_nc_ss=7f3a8&oh=00_AQbIKPgilrC9S7fCYXHdSP-XM6Ay-i5t91mNUxARIFhsOw&oe=6B36D6F5",
    "price": 21994,
    "price_history": [
     [
@@ -76176,6 +76590,29 @@
    "title": "Price988 Rolex Yacht-Master [hidden information] (40mm chocolate brown dial with rose gold trim, yacht mod",
    "url": "https://www.facebook.com/marketplace/item/2642430629534522/",
    "year": null
+  },
+  "2648302635635705": {
+   "filter_reason": "title doesn't mention Miata",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "2648302635635705",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:28+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": 109000,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/981719890_1130826163331663_6426109094276408839_n.jpg?stp=c52.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Z2YfTZvZDRgQ7kNvwHPh1bN&_nc_oc=AdoKNIlpbkLCprCpX8AcvVPMkzdgobS696KJDvtCnGpjGXU9gj9EKEEd_wCalq_mcyg&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=euhx7yIT2AwdAVtsYYKuyA&_nc_ss=7d3a8&oh=00_AQZn825jjRRXWkV0lTKBB_eG7D2lrA6c1KTl4eWsFCLQYg&oe=6B36C375",
+   "price": 11800,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     11800
+    ]
+   ],
+   "search": "Miata NB",
+   "status": "filtered",
+   "title": "2013 Honda CR-V EX L 4dr SUV",
+   "url": "https://www.facebook.com/marketplace/item/2648302635635705/",
+   "year": 2013
   },
   "2648415185608562": {
    "filter_reason": "title doesn't mention Miata",
@@ -76912,6 +77349,29 @@
    "title": "Price 1280 \u2013 Men\u2019s Automatic Watch with a Dark Brown Embossed Checkered Dial (40 mm)",
    "url": "https://www.facebook.com/marketplace/item/2710256149490131/",
    "year": null
+  },
+  "2713045812448805": {
+   "filter_reason": "title doesn't mention Civic",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "2713045812448805",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:13+00:00",
+   "location": "Cottondale, Alabama",
+   "mileage": 34000,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/939330745_1140069259065876_8733115467383873127_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=wbRYjo89niIQ7kNvwFqTWbc&_nc_oc=AdqCxiqGM0KPC3uokVmL2gvSExcNfCQ4GPE_RhB_g1TBIaSWALtD0jOo1zlqddHYt_8&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQYit1FCOKOM77U40AvE7kuGC9nLqAUgMTlheP81xudtEA&oe=6B36B75C",
+   "price": 20791,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     20791
+    ]
+   ],
+   "search": "Civic Si",
+   "status": "filtered",
+   "title": "2024 Chevrolet Malibu RS",
+   "url": "https://www.facebook.com/marketplace/item/2713045812448805/",
+   "year": 2024
   },
   "2716456005474619": {
    "filter_reason": "title doesn't mention Civic",
@@ -77769,6 +78229,29 @@
    "title": "6s n 7s c25s",
    "url": "https://www.facebook.com/marketplace/item/28351771974502473/",
    "year": null
+  },
+  "2837403506715869": {
+   "filter_reason": "title doesn't mention Tacoma",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "2837403506715869",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:52:48+00:00",
+   "location": "Cottondale, Alabama",
+   "mileage": 90000,
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/929890573_1900950621151368_5427997448751862600_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=E2Mw47RbQ24Q7kNvwHkXsJM&_nc_oc=Adqllt6GGC6ZBTiWHDq0dT1FXC-J-FKIPlFIn8fOi4yfVU3K7Y9VQrsC3ho-aC30VAM&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=wh4P1Fo8YebLUFNxtD0DQw&_nc_ss=7d3a8&oh=00_AQZMDbxVclamv4IlXp67q98cJxMFqS1XZay0pXvZftOr1w&oe=6B36DCE8",
+   "price": 33457,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     33457
+    ]
+   ],
+   "search": "Tacoma TRD",
+   "status": "filtered",
+   "title": "2024 GMC Sierra 1500 Elevation",
+   "url": "https://www.facebook.com/marketplace/item/2837403506715869/",
+   "year": 2024
   },
   "2838380986545240": {
    "filter_reason": "title doesn't mention Civic",
@@ -82589,6 +83072,29 @@
    "url": "https://www.facebook.com/marketplace/item/3063608307315906/",
    "year": 2005
   },
+  "3075034209499816": {
+   "filter_reason": "title doesn't mention 4Runner",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "3075034209499816",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:01+00:00",
+   "location": "Tuscaloosa, Alabama",
+   "mileage": 113000,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/981037093_1688451479387317_4509888251343835966_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Ch-S047kQaEQ7kNvwFykRWi&_nc_oc=Adq0RXipCLH2qnZ-ru6IOewxcPxqKXMnK0vnLU9fqdhJ7SLw1-H9G2MLvFNeT1ksCFM&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=aY9SpFZ2fFB_a_foA1MLJQ&_nc_ss=7d3a8&oh=00_AQbuVOLgENa-XBEHbeR1SbtO5atavJooBIgH8257xNa3Uw&oe=6B36D6CE",
+   "price": 27990,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     27990
+    ]
+   ],
+   "search": "4Runner",
+   "status": "filtered",
+   "title": "2023 Chevrolet Silverado 1500 Custom Crew Cab 4WD",
+   "url": "https://www.facebook.com/marketplace/item/3075034209499816/",
+   "year": 2023
+  },
   "3078395469165798": {
    "filter_reason": "title doesn't mention Miata",
    "first_seen": "2026-12-24T11:53:02+00:00",
@@ -86325,6 +86831,29 @@
    "url": "https://www.facebook.com/marketplace/item/4434894933491680/",
    "year": null
   },
+  "4437532363161592": {
+   "filter_reason": "title doesn't mention Civic",
+   "first_seen": "2026-12-27T11:52:48+00:00",
+   "id": "4437532363161592",
+   "is_pending": false,
+   "is_sold": false,
+   "last_seen": "2026-12-27T11:53:13+00:00",
+   "location": "Cottondale, Alabama",
+   "mileage": 300,
+   "photo": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.84726-6/982299216_1149556171204808_6633236071287490922_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=HdhwT3vtmrQQ7kNvwE8CJjO&_nc_oc=AdrKuxvAawa7TjVoxpdZ1rEYj5tP0IMmwuhhU2-TqmM9To591ZUpwzolfYuJFyR5sWg&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=xdXehqnWx37_PohJXW43qg&_nc_ss=7d3a8&oh=00_AQZPm-5OrqO1htu-1xolzMrNsuPDRNA6_3-azNbsQuU_lQ&oe=6B36B39E",
+   "price": 24706,
+   "price_history": [
+    [
+     "2026-12-27T11:52:48+00:00",
+     24706
+    ]
+   ],
+   "search": "Civic Si",
+   "status": "filtered",
+   "title": "2026 Chevrolet Trax LT",
+   "url": "https://www.facebook.com/marketplace/item/4437532363161592/",
+   "year": 2026
+  },
   "4441853369398273": {
    "filter_reason": "title doesn't mention Civic",
    "first_seen": "2026-10-17T11:52:38+00:00",
@@ -89229,15 +89758,15 @@
    "year": null
   },
   "922444570930866": {
-   "filter_reason": "title doesn't mention Civic",
+   "filter_reason": "title doesn't mention Miata",
    "first_seen": "2026-12-26T11:52:43+00:00",
    "id": "922444570930866",
    "is_pending": false,
    "is_sold": false,
-   "last_seen": "2026-12-26T11:53:04+00:00",
+   "last_seen": "2026-12-27T11:53:28+00:00",
    "location": "Tuscaloosa, Alabama",
    "mileage": null,
-   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/980985422_2865571093881674_5996788014016241479_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=TQY7F6cq2WkQ7kNvwHi0Szi&_nc_oc=AdpK6BtZKcelMDzTbeQBmjb0amtBZYCrozDFn_vU3s2zc8mWzwNbG51UF8sIF6ZGfzU&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=2WKyb17ammZpNUs6oTQGEA&_nc_ss=7d3a8&oh=00_AQUsupxIid04oZXNsOp9YS_zTbQ3ucvnp8--qki_-TSB1A&oe=6B357AC2",
+   "photo": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.84726-6/980985422_2865571093881674_5996788014016241479_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=TQY7F6cq2WkQ7kNvwHi0Szi&_nc_oc=AdpK6BtZKcelMDzTbeQBmjb0amtBZYCrozDFn_vU3s2zc8mWzwNbG51UF8sIF6ZGfzU&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=euhx7yIT2AwdAVtsYYKuyA&_nc_ss=7d3a8&oh=00_AQY4COstzippRwVGvG0lXjxnZBocbZx0t08vSIGmRws6nA&oe=6B36CC42",
    "price": 6000,
    "price_history": [
     [
@@ -89245,7 +89774,7 @@
      6000
     ]
    ],
-   "search": "Civic Si",
+   "search": "Miata NB",
    "status": "filtered",
    "title": "2010 gmc sierra 1500",
    "url": "https://www.facebook.com/marketplace/item/922444570930866/",
@@ -91511,5 +92040,5 @@
    "year": 2026
   }
  },
- "updated_at": "2026-12-26T11:53:17+00:00"
+ "updated_at": "2026-12-27T11:53:28+00:00"
 }
